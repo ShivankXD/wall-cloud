@@ -14,6 +14,8 @@ https://github.com/user-attachments/assets/bd33eace-c797-4129-905a-e2e512d832d1
 
 The clip was captured in the simulation at 3840 × 2160 and 30 fps. The inline player uses a 720p preview. The soundtrack uses recorded wind, rain, and thunder.
 
+**Video credit and reuse.** The original audiovisual work in the 4K, 1080p, and preview versions is © 2026 ShivankXD and available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Give credit, include a link to the license, and indicate any changes you make. [Video license and credit to copy](docs/media/VIDEO-LICENSE.txt)
+
 ## Screenshots
 
 | Street level | Above the neighborhood |
