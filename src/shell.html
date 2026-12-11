@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore a rural valley beneath a moving tornado. A standalone three-dimensional storm simulation.">
+<title>Wall Cloud</title>
+<style>
+  :root { color-scheme:dark; --ink:#f7f7ef; --soft:#d6d8cd; --accent:#dce6a3; }
+  * { box-sizing:border-box }
+  html, body { margin:0; width:100%; height:100%; overflow:hidden; background:#252b28; color:var(--ink); font: 16px/1.5 system-ui,sans-serif; }
+  [hidden] { display:none !important }
+  #view, #view canvas { position:fixed; inset:0; width:100%; height:100%; }
+  #view canvas { display:block; object-fit:contain; }
+  #view { background:#0d100e }
+  #shade { position:fixed; inset:0; pointer-events:none; background:linear-gradient(90deg,rgba(12,17,14,.58),transparent 58%),linear-gradient(0deg,rgba(12,17,14,.68),transparent 54%); transition:opacity .25s; }
+  #intro { position:fixed; left:clamp(24px,6vw,112px); bottom:clamp(44px,12vh,150px); max-width:min(80vw,530px); }
+  h1 { margin:0 0 .14em -.046em; font:500 clamp(3.75rem,9.2vw,9rem)/.84 Georgia,serif; letter-spacing:-.082em; text-shadow:0 10px 45px #0004; }
+  .intro-copy { color:var(--soft); max-width:32ch; margin:1.35rem 0 1.4rem; text-shadow:0 1px 12px #000; }
+  #enter { border:1px solid #e5edbc; background:#e5edbc; color:#182019; padding:.8em 1.25em; font:650 1rem/1.3 system-ui,sans-serif; cursor:pointer; border-radius:3px; }
+  #enter:hover { background:#f0f6d7; }
+  #enter:disabled { opacity:.65; cursor:wait; }
+  button:focus-visible, select:focus-visible { outline:2px solid #fff; outline-offset:4px; }
+  .keys { margin:1.3rem 0 0; display:block; color:var(--soft); font-size:.875rem; text-shadow:0 1px 8px #000; }
+  .keys span { display:inline-block; margin-right:1.05em; }
+  kbd { font:600 .82rem/1 system-ui,sans-serif; color:#fff; }
+  #settings { position:fixed; top:clamp(16px,3vh,36px); right:clamp(16px,3vw,46px); display:flex; align-items:center; gap:.85rem; background:#121915d9; border:1px solid #e4ead945; border-radius:4px; padding:.55rem .65rem .55rem .85rem; font-size:.875rem; }
+  #quality { appearance:none; color:var(--ink); padding:.32rem 1.65rem .32rem .68rem; font:600 .875rem system-ui,sans-serif; border:1px solid #d2dcc356; border-radius:3px; background:#29322b; cursor:pointer; }
+  #select-wrap { position:relative; }
+  #select-wrap::after { content:''; position:absolute; top:45%; right:.62rem; width:.35rem; height:.35rem; border:solid #d6d8cd; border-width:0 1px 1px 0; transform:rotate(45deg); pointer-events:none; }
+  #sound-settings { border:1px solid #d2dcc356; color:var(--ink); background:#29322b; padding:.32rem .58rem; border-radius:3px; cursor:pointer; font:600 .83rem system-ui,sans-serif; white-space:nowrap; }
+  #sound-settings[aria-pressed="false"] { background:#181e19; color:#c4cec5 }
+  #resolution { min-width:7.9em; color:var(--soft); text-align:right; font: .8rem/1.1 ui-monospace,monospace; white-space:nowrap; }
+  #hud { position:fixed; bottom:clamp(16px,3vh,34px); left:clamp(16px,3vw,46px); padding:.38rem .65rem; border-radius:3px; color:#f5f5ee; background:#10161097; font-size:.875rem; pointer-events:none; }
+  body.play #shade { opacity:0 }
+  #notice { max-width:35ch; color:#ffdfb3; }
+  @media(max-width:530px) { #resolution { display:none } .keys span { margin-right:.65em } }
+  @media(prefers-reduced-motion:reduce) { #shade { transition:none } }
+</style>
+</head>
+<body>
+<div id="view"><canvas id="world" aria-label="Interactive tornado scene"></canvas></div>
+<div id="shade"></div>
+<main id="intro">
+  <h1>Wall Cloud</h1>
+  <p class="intro-copy">Explore a rural valley beneath a moving tornado.</p>
+  <button id="enter" type="button" disabled>Loading scene…</button>
+  <div class="keys" aria-label="Controls">
+    <span><kbd>WASD</kbd> Move</span><span><kbd>Mouse</kbd> Look</span><span><kbd>Shift</kbd> Sprint</span><span><kbd>R</kbd> Reset</span><span><kbd>Esc</kbd> Menu</span><span><kbd>M</kbd> Sound</span>
+  </div>
+  <p id="notice" role="status" hidden></p>
+</main>
+<div id="settings">
+  <label for="quality">Render mode</label>
+  <div id="select-wrap"><select id="quality" aria-describedby="resolution">
+    <option value="auto">Auto</option>
+    <option value="1080">1080p</option>
+    <option value="2160">4K</option>
+  </select></div>
+  <output id="resolution" aria-live="polite"></output>
+  <button id="sound-settings" type="button" aria-pressed="true" title="Toggle sound with M">Sound on</button>
+</div>
+<div id="hud" hidden><kbd>Esc</kbd> Menu &nbsp;·&nbsp; <kbd>R</kbd> Reset view</div>
+<noscript>This scene requires JavaScript and WebGL 2.</noscript>
+<!-- THREE_LICENSE -->
+<script>/* BUNDLE */</script>
+</body>
+</html>

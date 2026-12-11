@@ -1,0 +1,11 @@
+{
+  "name": "wall-cloud",
+  "version": "1.0.0",
+  "description": "An explorable Three.js tornado scene",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "build": "node src/build.mjs docs/index.html" },
+  "dependencies": { "three": "0.183.0" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}

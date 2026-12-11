@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Watch the minute-long Wall Cloud tornado flythrough, captured inside the playable Three.js world.">
+<title>Wall Cloud flythrough</title>
+<style>
+  :root { color-scheme: dark; font-family: system-ui,sans-serif; background: #101613; color: #f3f1e6; }
+  body { margin: 0; }
+  main { width: min(1140px,calc(100% - 2rem)); margin: 2.5rem auto; }
+  header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .65rem 1rem; }
+  h1 { font: 500 clamp(2.5rem,8vw,5.5rem)/.95 Georgia,serif; margin: 0; letter-spacing: -.05em; }
+  a { color: #dce6a3; }
+  a:focus-visible { outline: 2px solid #f3f1e6; outline-offset: 4px; }
+  video { display: block; width: 100%; background: #0b0f0c; aspect-ratio: 16 / 9; margin-top: 1.45rem; }
+  footer { display: flex; gap: .65rem 1.4rem; flex-wrap: wrap; align-items: center; margin-top: 1rem; }
+  p { color: #c9cfc3; margin: 0; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Wall Cloud</h1>
+    <a href="./">Play the world</a>
+  </header>
+  <video controls playsinline preload="metadata" poster="media/meadow.jpg" aria-label="60-second Wall Cloud flythrough">
+    <source src="media/wall-cloud-flythrough.mp4" type="video/mp4">
+    <a href="media/wall-cloud-flythrough.mp4">Open the flythrough MP4</a>
+  </video>
+  <footer>
+    <p>60 seconds · Captured in the Three.js simulation</p>
+    <a href="https://github.com/ShivankXD/wall-cloud/releases/latest/download/wall-cloud-4k.mp4">Download 4K MP4</a>
+    <a href="https://github.com/ShivankXD/wall-cloud">View source on GitHub</a>
+  </footer>
+</main>
+</body>
+</html>
