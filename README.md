@@ -8,11 +8,11 @@ Explore a small rural town as a tornado crosses the fields. Wall Cloud is an int
 
 ## 60-second flythrough
 
-<video src="https://shivankxd.github.io/wall-cloud/media/wall-cloud-flythrough.mp4" poster="https://shivankxd.github.io/wall-cloud/media/meadow.jpg" width="100%" controls preload="metadata"></video>
+https://github.com/user-attachments/assets/bd33eace-c797-4129-905a-e2e512d832d1
 
 [Watch in the browser](https://shivankxd.github.io/wall-cloud/flythrough.html) · [Download the 4K MP4](https://github.com/ShivankXD/wall-cloud/releases/latest/download/wall-cloud-4k.mp4) · [Download the 1080p MP4](https://github.com/ShivankXD/wall-cloud/releases/latest/download/wall-cloud-1080p.mp4)
 
-The clip was captured in the simulation at 3840 × 2160 and 30 fps. The soundtrack uses recorded wind, rain, and thunder.
+The clip was captured in the simulation at 3840 × 2160 and 30 fps. The inline player uses a 720p preview. The soundtrack uses recorded wind, rain, and thunder.
 
 ## Screenshots
 
